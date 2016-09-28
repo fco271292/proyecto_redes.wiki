@@ -28,4 +28,13 @@ dataSource {
     defaultTransactionIsolation = java.sql.Connection.TRANSACTION_READ_COMMITTED
   }
 } 
+sftp{
+  host = 'IP'
+  username = 'user'
+  password = 'password'
+  port = 'port'
+}
+
+local="pathLocal"
+server="pathRemote"
 ```   
