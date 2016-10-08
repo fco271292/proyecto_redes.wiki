@@ -15,4 +15,6 @@ export CATALINA_OPTS="$CATALINA_OPTS -XX:MaxPermSize=256m"
 export CATALINA_OPTS="$CATALINA_OPTS -Xss2m"
 export CATALINA_OPTS="$CATALINA_OPTS -XX:+UseConcMarkSweepGC"
 export CATALINA_OPTS="$CATALINA_OPTS -XX:+CMSClassUnloadingEnabled"
-```
+```   
+Recomendaciones sobre la configuracion de Tomcat   
+https://docs.oracle.com/cd/E40520_01/integrator.311/integrator_install/src/cli_ldi_server_config.html
